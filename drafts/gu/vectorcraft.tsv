@@ -1,0 +1,10 @@
+# Gujarati VectorCraft diagnostics pending native review (storytold/vectorcraft#11815).
+	{folders} and {files} searched
+@msg	the document sets a bleed that this PDF/X file leaves out: turn on Use document bleed settings
+@msg	PDF writer error: {0}
+	Production Preflight
+	Findings
+	Missing font; fallback will be used
+preflight-output	Screen
+@plural	{n} folder|{n} folders
+@plural	{n} file|{n} files
