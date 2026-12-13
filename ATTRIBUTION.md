@@ -602,3 +602,16 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## VectorCraft Telugu starter catalog (2026-12-11)
+
+Fifteen original Telugu translations for Type, Layers, Artboards, and Export,
+drafted with OpenAI Codex assistance from the plain meaning of the English
+strings in `vectorcraft@9cc4135ee7ac26d22efb2c0022ff89daa05008cc` and following
+the shared terms in `locales/te/common.tsv`. No human translator is recorded.
+Native-speaker review is pending for all fifteen translations.
+
+Twelve app-specific entries are listed in `drafts/te/vectorcraft.tsv` for
+Weblate export after VectorCraft's cutover. The three shared entries
+(`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
+listed in `drafts/te/common.tsv` for review in Weblate's shared component.
