@@ -572,6 +572,13 @@ draft list cannot name an override of a shared string. The app's 56 `@msgplural`
 since the catalog format has no `@msgplural` context, and neither are two `@msg` rows whose unclosed `{` can
 never match.
 
+The follow-up ports 71 more of Patrik Lermon (@kler)'s rows from `vectorcraft@73baee71572ed594b2ee9b30e5a7eda9115d5f2b`,
+the newer revision of the same pull request. These rows are listed in `drafts/sv/vectorcraft.tsv`.
+Of the other changed entries, 389 already match the catalog and 13 keep existing wording. The RTF
+message with an unclosed `{` stays out of this catalog.
+Three rows take VectorCraft's Swedish Pathfinder wording from `vectorcraft@811b38c731`.
+Both command labels use `Kontur`, as does the warning about removing unpainted artwork.
+
 ## VectorCraft: Hebrew rows from vectorcraft#11845 (2026-12-12)
 
 59 rows of `locales/he/vectorcraft.tsv` (58 interface rows and the `@id` row `file.close`) come from the
