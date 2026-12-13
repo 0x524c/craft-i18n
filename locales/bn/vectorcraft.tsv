@@ -664,8 +664,8 @@
 	Character options	অক্ষরের বিকল্প
 	Character Rotation	অক্ষরের ঘূর্ণন
 #	Character Set:	
-	Character Style	অক্ষরের শৈলী
-	Character Style Options	অক্ষরের শৈলীর বিকল্প
+	Character Style	অক্ষর শৈলী
+	Character Style Options	অক্ষর শৈলীর বিকল্প
 #	Character:	
 #	Charcoal	
 #	Charcoal…	
@@ -1210,7 +1210,7 @@
 #	Dry Brush…	
 #	Duotone Gradients	
 #	Duplicate and Offset 10 pt	
-	Duplicate Artboard	আর্টবোর্ডের অনুলিপি তৈরি করুন
+	Duplicate Artboard	আর্টবোর্ড প্রতিলিপি
 #	Duplicate Artboards	
 #	Duplicate Brush	
 #	Duplicate Character Style	
@@ -1921,10 +1921,10 @@
 #	Joins	
 #	Joins:	
 #	Justification…	
-	Justify all lines	সব লাইন দুই প্রান্তে সারিবদ্ধ করুন
-	Justify with last line aligned center	দুই প্রান্তে সারিবদ্ধ করুন, শেষ লাইন মাঝে রাখুন
-	Justify with last line aligned left	দুই প্রান্তে সারিবদ্ধ করুন, শেষ লাইন বামে রাখুন
-	Justify with last line aligned right	দুই প্রান্তে সারিবদ্ধ করুন, শেষ লাইন ডানে রাখুন
+	Justify all lines	সব লাইন উভয়পাশে সাজান
+	Justify with last line aligned center	উভয়পাশে সাজান, শেষ লাইন মাঝে রাখুন
+	Justify with last line aligned left	উভয়পাশে সাজান, শেষ লাইন বামে রাখুন
+	Justify with last line aligned right	উভয়পাশে সাজান, শেষ লাইন ডানে রাখুন
 #	Keep a link to an image file instead of only embedding it	
 #	Keep both sides the same width	
 #	Keep Formatting	
@@ -2734,8 +2734,8 @@
 #@msg	panel is not in a dock group	
 #@msg	panel must name a registered panel	
 #	Panels Except Tools and Control	
-	Paragraph Style	অনুচ্ছেদের শৈলী
-	Paragraph Style Options	অনুচ্ছেদের শৈলীর বিকল্প
+	Paragraph Style	অনুচ্ছেদ শৈলী
+	Paragraph Style Options	অনুচ্ছেদ শৈলীর বিকল্প
 #	Paragraph Symbol	
 #	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	
 #	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	
