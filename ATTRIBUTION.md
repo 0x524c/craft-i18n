@@ -561,7 +561,7 @@ strings in `vectorcraft@9cc4135ee7ac26d22efb2c0022ff89daa05008cc` and following
 the shared terms in `locales/te/common.tsv`. No human translator is recorded.
 Native-speaker review is pending for all fifteen translations.
 
-Twelve entries are listed in `drafts/te/vectorcraft.tsv`. The Weblate bridge
-will export them once VectorCraft joins its `COMPONENTS` at cutover. The three
-keys found in other locales' shared catalogs (`Artboard`, `Artboards`, and
-`Export As…`) will be excluded from the VectorCraft component as shared keys.
+Twelve app-specific entries are listed in `drafts/te/vectorcraft.tsv` for
+Weblate export after VectorCraft's cutover. The three shared entries
+(`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
+listed in `drafts/te/common.tsv` for review in Weblate's shared component.
